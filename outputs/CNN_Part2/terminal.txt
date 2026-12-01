@@ -1,0 +1,52 @@
+Executing on device: cpu
+
+=================================================================
+1. LOADING CIFAR-10 WITH DATA AUGMENTATION
+=================================================================
+Using the latest cached version of the dataset since uoft-cs/cifar10 couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'plain_text' at /Users/abhinav/Documents/Codex/2026-12-01/implement-the-following-two-deep-learning/work/hf/datasets/uoft-cs___cifar10/plain_text/0.0.0/0b2714987fa478483af9968de7c934580d0bb9a2 (last modified on Tue Dec  1 20:14:03 2026).
+Subsets Ready -> Train: 10000 (Augmented), Val: 2000, Test: 2000
+
+=================================================================
+2. IMPLEMENTING & COMPARING PLAIN CNN vs. RESIDUAL CNN
+=================================================================
+--- Training Plain CNN (No Skip Connections) ---
+[Plain-CNN] Epoch 01/06 | Train Loss: 1.9131 | Val Acc: 28.15%
+[Plain-CNN] Epoch 02/06 | Train Loss: 1.7458 | Val Acc: 34.25%
+[Plain-CNN] Epoch 03/06 | Train Loss: 1.6265 | Val Acc: 42.20%
+[Plain-CNN] Epoch 04/06 | Train Loss: 1.5100 | Val Acc: 42.50%
+[Plain-CNN] Epoch 05/06 | Train Loss: 1.4076 | Val Acc: 51.55%
+[Plain-CNN] Epoch 06/06 | Train Loss: 1.3403 | Val Acc: 49.55%
+
+--- Training Residual CNN (With Skip Connections) ---
+[Residual-CNN] Epoch 01/06 | Train Loss: 1.8707 | Val Acc: 36.75%
+[Residual-CNN] Epoch 02/06 | Train Loss: 1.5992 | Val Acc: 36.85%
+[Residual-CNN] Epoch 03/06 | Train Loss: 1.4379 | Val Acc: 48.60%
+[Residual-CNN] Epoch 04/06 | Train Loss: 1.3002 | Val Acc: 46.50%
+[Residual-CNN] Epoch 05/06 | Train Loss: 1.1933 | Val Acc: 54.55%
+[Residual-CNN] Epoch 06/06 | Train Loss: 1.1223 | Val Acc: 59.75%
+/Users/abhinav/Documents/Codex/2026-12-01/implement-the-following-two-deep-learning/work/repo/cnn_part2.py:202: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+
+=================================================================
+3. TRANSFER LEARNING: FROZEN FEATURE EXTRACTION vs. PARTIAL FINE-TUNING
+=================================================================
+--- 3a. Frozen Feature Extraction (Only Linear Head Trained) ---
+[Frozen-Backbone] Epoch 01/04 | Train Loss: 1.7861 | Val Acc: 62.80%
+[Frozen-Backbone] Epoch 02/04 | Train Loss: 1.1119 | Val Acc: 70.10%
+[Frozen-Backbone] Epoch 03/04 | Train Loss: 0.9193 | Val Acc: 71.60%
+[Frozen-Backbone] Epoch 04/04 | Train Loss: 0.8395 | Val Acc: 72.30%
+
+--- 3b. Partial Fine-Tuning (Layer4 + Linear Head Trained) ---
+[Partial-FineTune] Epoch 01/04 | Train Loss: 0.8813 | Val Acc: 82.30%
+[Partial-FineTune] Epoch 02/04 | Train Loss: 0.2374 | Val Acc: 83.10%
+[Partial-FineTune] Epoch 03/04 | Train Loss: 0.1152 | Val Acc: 83.50%
+[Partial-FineTune] Epoch 04/04 | Train Loss: 0.0821 | Val Acc: 82.70%
+
+=================================================================
+4. FEATURE MAP VISUALIZATION & GRAD-CAM EXPLANATIONS
+=================================================================
+/Users/abhinav/Documents/Codex/2026-12-01/implement-the-following-two-deep-learning/work/repo/cnn_part2.py:264: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+/Users/abhinav/Documents/Codex/2026-12-01/implement-the-following-two-deep-learning/work/repo/cnn_part2.py:323: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()

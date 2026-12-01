@@ -1,0 +1,75 @@
+=================================================================
+1. HUGGING FACE HUB, DATASET REPOSITORY & MODEL CARDS
+=================================================================
+Dataset Repository : uoft-cs/cifar10
+Downloads          : 256272
+Task Categories    : ['image-classification']
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Model Repository   : google/vit-base-patch16-224
+Pipeline Tag       : image-classification
+Model Card Summary (First 300 chars):
+
+# Vision Transformer (base-sized model) 
+
+Vision Transformer (ViT) model pre-trained on ImageNet-21k (14 million images, 21,843 classes) at resolution 224x224, and fine-tuned on ImageNet 2012 (1 million images, 1,000 classes) at resolution 224x224. It was introduced in the paper [An Image is Worth ...
+
+=================================================================
+2 & 3. NUMPY CONVOLUTION, MAX-POOLING & DIMENSION EXPLORATION
+=================================================================
+Input Matrix (5x5):
+ [[1. 2. 0. 1. 3.]
+ [4. 1. 1. 0. 2.]
+ [2. 3. 1. 2. 1.]
+ [0. 1. 4. 3. 2.]
+ [2. 0. 1. 1. 0.]]
+
+Kernel (3x3):
+ [[ 1.  0. -1.]
+ [ 1.  0. -1.]
+ [ 1.  0. -1.]]
+
+Conv2D Output (stride=1, padding=0) -> Shape (3, 3):
+ [[ 5.  3. -4.]
+ [ 0.  0.  1.]
+ [-2. -2.  3.]]
+
+MaxPool2D Output (pool=2x2, stride=1) -> Shape (2, 2):
+ [[5. 3.]
+ [0. 3.]]
+
+--- Exploring Kernel Size, Stride, and Padding on a 32x32 Input ---
+K=3, S=1, P=0 -> Output: 30x30 | Valid padding: shrinks spatial size by (K-1)
+K=3, S=1, P=1 -> Output: 32x32 | Same padding (P=1 for K=3, S=1): preserves 32x32 dimensions
+K=5, S=1, P=2 -> Output: 32x32 | Larger kernel (K=5) with P=2: larger receptive field, preserves 32x32
+K=3, S=2, P=1 -> Output: 16x16 | Stride=2: downsamples spatial dimensions by half
+
+=================================================================
+4. LOADING CIFAR-10 & CREATING TRAIN / VAL / TEST SUBSETS
+=================================================================
+CIFAR-10 Classes: ['airplane', 'automobile', 'bird', 'cat', 'deer', 'dog', 'frog', 'horse', 'ship', 'truck']
+Subset Sizes -> Train: 10000, Validation: 2000, Test: 2000
+Batch Tensor Shape : torch.Size([64, 3, 32, 32]) (Batch, Channels, Height, Width)
+
+=================================================================
+5. TRAINING & EVALUATING BASIC CNN ON CIFAR-10
+=================================================================
+Executing on device: cpu
+Epoch [01/10] | Train Loss: 1.8740, Train Acc: 31.10% | Val Loss: 1.5605, Val Acc: 42.85%
+Epoch [02/10] | Train Loss: 1.5046, Train Acc: 44.66% | Val Loss: 1.4012, Val Acc: 47.75%
+Epoch [03/10] | Train Loss: 1.3335, Train Acc: 51.79% | Val Loss: 1.3137, Val Acc: 52.95%
+Epoch [04/10] | Train Loss: 1.1838, Train Acc: 57.31% | Val Loss: 1.2015, Val Acc: 56.75%
+Epoch [05/10] | Train Loss: 1.0651, Train Acc: 62.07% | Val Loss: 1.1218, Val Acc: 60.20%
+Epoch [06/10] | Train Loss: 0.9492, Train Acc: 65.74% | Val Loss: 1.1714, Val Acc: 59.30%
+Epoch [07/10] | Train Loss: 0.8380, Train Acc: 70.31% | Val Loss: 1.1269, Val Acc: 60.20%
+Epoch [08/10] | Train Loss: 0.7505, Train Acc: 73.75% | Val Loss: 1.0787, Val Acc: 63.05%
+Epoch [09/10] | Train Loss: 0.6541, Train Acc: 76.69% | Val Loss: 1.0797, Val Acc: 62.85%
+Epoch [10/10] | Train Loss: 0.5599, Train Acc: 80.31% | Val Loss: 1.1483, Val Acc: 64.15%
+
+Final Test Accuracy (2,000 images): 63.70%
+/Users/abhinav/Documents/Codex/2026-12-01/implement-the-following-two-deep-learning/work/repo/cnn_part1.py:299: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+/Users/abhinav/Documents/Codex/2026-12-01/implement-the-following-two-deep-learning/work/repo/cnn_part1.py:321: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+/Users/abhinav/Documents/Codex/2026-12-01/implement-the-following-two-deep-learning/work/repo/cnn_part1.py:344: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
