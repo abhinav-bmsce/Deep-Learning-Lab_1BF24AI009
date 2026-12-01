@@ -1,0 +1,5 @@
+ablation.png and terminal.txt are the original full AG News run (120,000 training articles, 7,600 test articles, four epochs). ablation.csv contains the scores as printed, rounded to four decimals. The same 7,600 articles were evaluated clean and with seeded spelling errors.
+
+confusion_matrix_run contains a separate full run of all three models using the same data, seed and settings. The original program discarded its confusion matrices after computing accuracy and macro-F1. In the repeat run, a temporary copy also exported each matrix at that point. confusion_counts.csv and confusion_matrices.png use those observed counts. Each row is a true class and each predicted-class column is a count of articles.
+
+earlier_runs contains the original smaller runs. The 8,000-article run used the full test split and three training epochs. The smoke test used 128 articles per split and one epoch.

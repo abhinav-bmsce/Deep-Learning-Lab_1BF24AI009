@@ -1,0 +1,7 @@
+model,test_condition,accuracy,macro_f1
+Mean baseline,clean,0.7764,0.7734
+Mean baseline,typos,0.6557,0.6332
+CNN,clean,0.7707,0.7719
+CNN,typos,0.7289,0.7302
+CNN + typos,clean,0.7780,0.7791
+CNN + typos,typos,0.7517,0.7534

@@ -1,0 +1,1 @@
+BPTT gradient check passed. Maximum absolute error 9.85e-12

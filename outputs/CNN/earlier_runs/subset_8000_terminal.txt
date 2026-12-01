@@ -1,0 +1,37 @@
+
+Fontconfig error: No writable cache directories
+	/opt/homebrew/var/cache/fontconfig
+	/Users/abhinav/.cache/fontconfig
+	/Users/abhinav/.fontconfig
+
+Fontconfig error: No writable cache directories
+	/opt/homebrew/var/cache/fontconfig
+	/Users/abhinav/.cache/fontconfig
+	/Users/abhinav/.fontconfig
+
+Fontconfig error: No writable cache directories
+	/opt/homebrew/var/cache/fontconfig
+	/Users/abhinav/.cache/fontconfig
+	/Users/abhinav/.fontconfig
+
+Fontconfig error: No writable cache directories
+	/opt/homebrew/var/cache/fontconfig
+	/Users/abhinav/.cache/fontconfig
+	/Users/abhinav/.fontconfig
+Matplotlib is building the font cache; this may take a moment.
+Training articles: 8000 | Test articles: 7600
+Mean baseline epoch 1: loss 1.3282
+Mean baseline epoch 2: loss 1.1162
+Mean baseline epoch 3: loss 0.8113
+Mean baseline  clean  accuracy 0.7764  macro-F1 0.7734
+Mean baseline  typos  accuracy 0.6557  macro-F1 0.6332
+CNN epoch 1: loss 1.2038
+CNN epoch 2: loss 0.7098
+CNN epoch 3: loss 0.4142
+CNN            clean  accuracy 0.7707  macro-F1 0.7719
+CNN            typos  accuracy 0.7289  macro-F1 0.7302
+CNN + typos epoch 1: loss 1.2389
+CNN + typos epoch 2: loss 0.8235
+CNN + typos epoch 3: loss 0.5602
+CNN + typos    clean  accuracy 0.7780  macro-F1 0.7791
+CNN + typos    typos  accuracy 0.7517  macro-F1 0.7534

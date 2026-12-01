@@ -1,0 +1,19 @@
+Training articles: 120000 | Test articles: 7600
+Mean baseline epoch 1: loss 0.5537
+Mean baseline epoch 2: loss 0.2571
+Mean baseline epoch 3: loss 0.2069
+Mean baseline epoch 4: loss 0.1752
+Mean baseline  clean  accuracy 0.9161  macro-F1 0.9159
+Mean baseline  typos  accuracy 0.9058  macro-F1 0.9058
+CNN epoch 1: loss 0.5151
+CNN epoch 2: loss 0.2547
+CNN epoch 3: loss 0.1725
+CNN epoch 4: loss 0.1117
+CNN            clean  accuracy 0.8937  macro-F1 0.8936
+CNN            typos  accuracy 0.8801  macro-F1 0.8803
+CNN + typos epoch 1: loss 0.5631
+CNN + typos epoch 2: loss 0.3071
+CNN + typos epoch 3: loss 0.2455
+CNN + typos epoch 4: loss 0.2072
+CNN + typos    clean  accuracy 0.9074  macro-F1 0.9071
+CNN + typos    typos  accuracy 0.8992  macro-F1 0.8989

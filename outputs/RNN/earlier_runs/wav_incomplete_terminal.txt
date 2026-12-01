@@ -1,0 +1,10 @@
+BPTT gradient check passed. Maximum absolute error 9.85e-12
+Training utterances: 2700 | Test utterances: 300
+Epoch 1: mean loss 0.9277
+Epoch 2: mean loss 0.4113
+Epoch 3: mean loss 0.3633
+Epoch 4: mean loss 0.2823
+Epoch 5: mean loss 0.2403
+Epoch 6: mean loss 0.2132
+Epoch 7: mean loss 0.1491
+Epoch 8: mean loss 0.1315

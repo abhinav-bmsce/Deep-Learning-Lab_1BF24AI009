@@ -1,0 +1,25 @@
+model,test_condition,true_class,predicted_World,predicted_Sports,predicted_Business,predicted_Sci/Tech
+Mean baseline,clean,World,1722,51,68,59
+Mean baseline,clean,Sports,24,1859,10,7
+Mean baseline,clean,Business,71,12,1670,147
+Mean baseline,clean,Sci/Tech,51,18,120,1711
+Mean baseline,typos,World,1688,57,74,81
+Mean baseline,typos,Sports,32,1836,12,20
+Mean baseline,typos,Business,66,11,1629,194
+Mean baseline,typos,Sci/Tech,42,15,112,1731
+CNN,clean,World,1717,61,88,34
+CNN,clean,Sports,52,1817,24,7
+CNN,clean,Business,86,18,1679,117
+CNN,clean,Sci/Tech,79,20,222,1579
+CNN,typos,World,1673,60,107,60
+CNN,typos,Sports,64,1781,32,23
+CNN,typos,Business,91,19,1633,157
+CNN,typos,Sci/Tech,77,24,197,1602
+CNN + typos,clean,World,1718,58,73,51
+CNN + typos,clean,Sports,23,1855,15,7
+CNN + typos,clean,Business,85,16,1643,156
+CNN + typos,clean,Sci/Tech,62,23,135,1680
+CNN + typos,typos,World,1704,64,81,51
+CNN + typos,typos,Sports,25,1843,18,14
+CNN + typos,typos,Business,85,22,1636,157
+CNN + typos,typos,Sci/Tech,66,27,156,1651

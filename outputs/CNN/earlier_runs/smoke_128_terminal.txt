@@ -1,0 +1,10 @@
+Training articles: 128 | Test articles: 128
+Mean baseline epoch 1: loss 1.3844
+Mean baseline  clean  accuracy 0.2109  macro-F1 0.1552
+Mean baseline  typos  accuracy 0.2109  macro-F1 0.1456
+CNN epoch 1: loss 1.5825
+CNN            clean  accuracy 0.2969  macro-F1 0.1614
+CNN            typos  accuracy 0.2656  macro-F1 0.1413
+CNN + typos epoch 1: loss 1.5504
+CNN + typos    clean  accuracy 0.2969  macro-F1 0.1700
+CNN + typos    typos  accuracy 0.2891  macro-F1 0.1724

@@ -1,0 +1,5 @@
+The primary run used prepared MFCC sequences from the Free Spoken Digit Dataset, with 2,700 training utterances, 300 held-out utterances and eight epochs. The original figure shows the hidden state by frame for the first test utterance (left) and the test-set confusion matrix for all ten digits (right).
+
+terminal.txt is the original run log. gradient_verification.txt extracts the numerical BPTT check from its first line. The check compares analytical and finite-difference derivatives on a fixed numerical input.
+
+earlier_runs contains a separate one-epoch WAV-input test with its figure and terminal output. The earlier eight-epoch WAV attempt ended during plotting. Its partial terminal log is included.
